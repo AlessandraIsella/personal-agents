@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 912" width="960" height="912" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Daily news workflow</title>
+<desc id="d">Seven steps from RSS feeds to a Notion page. Steps 1 to 5 handle untrusted text; two of them call a model. Steps 6 and 7 are code that validates and publishes.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8c959f"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="959" height="911" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="32" y="44" font-size="18" font-weight="600" fill="#1f2328">Daily news · workflow</text>
+<rect x="700" y="28" width="16" height="16" rx="4" fill="#f6f8fa" stroke="#d0d7de"/><text x="724" y="41" font-size="12" fill="#57606a">Code</text>
+<rect x="780" y="28" width="16" height="16" rx="4" fill="#eef2ff" stroke="#6366f1"/><text x="804" y="41" font-size="12" fill="#57606a">Model call</text>
+<rect x="340" y="72" width="280" height="40" rx="20" fill="#ffffff" stroke="#8c959f"/>
+<text x="480" y="97" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">Public RSS feeds</text>
+<rect x="24" y="132" width="912" height="468" rx="10" fill="#fff8e6" stroke="#f0d58a"/>
+<text x="920" y="154" font-size="11" fill="#8a6100" text-anchor="end"><tspan font-weight="700" letter-spacing="0.6">UNTRUSTED ZONE</tspan><tspan dx="8">article text is data, never instructions</tspan></text>
+<rect x="24" y="616" width="912" height="204" rx="10" fill="#eafaf0" stroke="#9ad5ae"/>
+<text x="920" y="638" font-size="11" fill="#1a7f37" text-anchor="end"><tspan font-weight="700" letter-spacing="0.6">VALIDATED ZONE</tspan><tspan dx="8">only what the code has checked goes out</tspan></text>
+<line x1="480" y1="112" x2="480" y2="165" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="228" x2="480" y2="253" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="316" x2="480" y2="341" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="404" x2="480" y2="429" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="492" x2="480" y2="517" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="580" x2="480" y2="649" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="712" x2="480" y2="737" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="480" y1="800" x2="480" y2="845" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="250" y="168" width="460" height="60" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="280" cy="198" r="13" fill="#57606a"/>
+<text x="280" y="203" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="306" y="194" font-size="14" font-weight="600" fill="#1f2328">Read the feeds</text>
+<text x="306" y="213" font-size="12" fill="#57606a">RSS, Atom and RDF · URLs normalised</text>
+<text x="694" y="194" font-size="10" font-weight="700" fill="#8c959f" text-anchor="end" letter-spacing="0.8">CODE</text>
+<rect x="250" y="256" width="460" height="60" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<circle cx="280" cy="286" r="13" fill="#6366f1"/>
+<text x="280" y="291" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="306" y="282" font-size="14" font-weight="600" fill="#1f2328">Group into stories</text>
+<text x="306" y="301" font-size="12" fill="#57606a">answers with IDs only, nothing else</text>
+<text x="694" y="282" font-size="10" font-weight="700" fill="#4338ca" text-anchor="end" letter-spacing="0.8">HAIKU</text>
+<rect x="250" y="344" width="460" height="60" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="280" cy="374" r="13" fill="#57606a"/>
+<text x="280" y="379" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="306" y="370" font-size="14" font-weight="600" fill="#1f2328">Choose</text>
+<text x="306" y="389" font-size="12" fill="#57606a">count independent newsrooms · quota 4/3/3</text>
+<text x="694" y="370" font-size="10" font-weight="700" fill="#8c959f" text-anchor="end" letter-spacing="0.8">CODE</text>
+<rect x="250" y="432" width="460" height="60" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="280" cy="462" r="13" fill="#57606a"/>
+<text x="280" y="467" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="306" y="458" font-size="14" font-weight="600" fill="#1f2328">Fetch full text</text>
+<text x="306" y="477" font-size="12" fill="#57606a">chosen stories only · plain text, never HTML</text>
+<text x="694" y="458" font-size="10" font-weight="700" fill="#8c959f" text-anchor="end" letter-spacing="0.8">CODE</text>
+<rect x="250" y="520" width="460" height="60" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<circle cx="280" cy="550" r="13" fill="#6366f1"/>
+<text x="280" y="555" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="306" y="546" font-size="14" font-weight="600" fill="#1f2328">Write</text>
+<text x="306" y="565" font-size="12" fill="#57606a">headline and paragraph · one call per story</text>
+<text x="694" y="546" font-size="10" font-weight="700" fill="#4338ca" text-anchor="end" letter-spacing="0.8">SONNET</text>
+<rect x="250" y="652" width="460" height="60" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="280" cy="682" r="13" fill="#57606a"/>
+<text x="280" y="687" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="306" y="678" font-size="14" font-weight="600" fill="#1f2328">Validate</text>
+<text x="306" y="697" font-size="12" fill="#57606a">length, no URLs · links attached from the database</text>
+<text x="694" y="678" font-size="10" font-weight="700" fill="#8c959f" text-anchor="end" letter-spacing="0.8">CODE</text>
+<rect x="250" y="740" width="460" height="60" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="280" cy="770" r="13" fill="#57606a"/>
+<text x="280" y="775" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="306" y="766" font-size="14" font-weight="600" fill="#1f2328">Publish</text>
+<text x="306" y="785" font-size="12" fill="#57606a">same day twice rewrites the same page</text>
+<text x="694" y="766" font-size="10" font-weight="700" fill="#8c959f" text-anchor="end" letter-spacing="0.8">CODE</text>
+<rect x="340" y="848" width="280" height="40" rx="20" fill="#ffffff" stroke="#8c959f"/>
+<text x="480" y="873" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">Notion page · the brief</text>
+<path d="M60 402 v56 a70 10 0 0 0 140 0 v-56" fill="#ffffff" stroke="#8c959f"/>
+<ellipse cx="130" cy="402" rx="70" ry="10" fill="#ffffff" stroke="#8c959f"/>
+<text x="130" y="436" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Agent database</text>
+<text x="130" y="452" font-size="11" fill="#57606a" text-anchor="middle">articles, stories</text>
+<path d="M250 198 H130 V389" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="138" y="190" font-size="11" fill="#57606a">stores articles</text>
+<path d="M130 468 V682 H247" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="138" y="674" font-size="11" fill="#57606a">links come from here</text>
+<line x1="710" y1="286" x2="737" y2="286" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<rect x="740" y="256" width="180" height="60" rx="10" fill="#ffffff" stroke="#8c959f" stroke-dasharray="4 4"/>
+<text x="752" y="281" font-size="11" font-weight="600" fill="#1f2328">If the model is down</text>
+<text x="752" y="298" font-size="11" fill="#57606a">raw list of latest articles</text>
+<line x1="710" y1="550" x2="737" y2="550" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<rect x="740" y="520" width="180" height="60" rx="10" fill="#ffffff" stroke="#8c959f" stroke-dasharray="4 4"/>
+<text x="752" y="545" font-size="11" font-weight="600" fill="#1f2328">If invalid twice, or cost cap</text>
+<text x="752" y="562" font-size="11" fill="#57606a">story without paragraph</text>
+</svg>
