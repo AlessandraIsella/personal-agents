@@ -10,7 +10,7 @@ I wanted to stay informed, with news personalised to the topics I care about. So
 
 ## What it does
 
-- **Input:** public RSS feeds from newspapers and news sites, on chosen topics. Feeds and topics can be found in two config files.
+- **Input:** public RSS feeds from newspapers and news sites, on chosen topics. Feeds and topics are set in two config files.
 - **Output:** a page in a Notion database. For each story: a headline, a 100–150 word paragraph, and links to the outlets that reported it. A status line at the bottom says which feeds failed, how many articles were read, and what the run cost.
 - **Schedule:** feeds are collected every day at 06:15; the brief is written on Monday, Wednesday and Friday at 06:30 and covers everything since the previous brief.
 - **Out of scope for v1:** email newsletters, podcasts, embeddings.
