@@ -2,7 +2,7 @@
 
 AI agents and workflows I design, build and run for myself on my own server.
 
-The code is private. This repository documents how each agent is built: what it does, its workflow, the design decisions and what I rejected, security, reliability, evaluation and cost. Every page follows the same outline.
+The code is private. This repository documents how each agent is built: why I built it, what it does, its workflow, the design decisions and what I rejected, security, reliability, evaluation and cost. Every page follows the same outline.
 
 | Agent | What it does |
 |---|---|

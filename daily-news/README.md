@@ -4,6 +4,10 @@ A personal news agent. Three mornings a week it reads selected RSS feeds, groups
 
 The code is private. This document explains how the agent is built and why.
 
+## Why I built it
+
+I wanted to stay informed, with news personalised to the topics I care about. So I built an agent that reads the sources I choose and briefs me on those topics.
+
 ## What it does
 
 - **Input:** public RSS feeds from newspapers and news sites, on chosen topics. Feeds and topics can be found in two config files.
