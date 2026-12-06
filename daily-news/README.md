@@ -6,8 +6,8 @@ The code is private. This document explains how the agent is built and why.
 
 ## What it does
 
-- **Input:** public RSS feeds from newspapers and news sites, on three topics: world geopolitics, tech, and Italy. I choose the feeds and the topics in two config files.
-- **Output:** a page in a Notion database. For each story: a headline, a 100–150 word paragraph in Italian, and links to the outlets that reported it. A status line at the bottom says which feeds failed, how many articles were read, and what the run cost.
+- **Input:** public RSS feeds from newspapers and news sites, on chosen topics. Feeds and topics can be found in two config files.
+- **Output:** a page in a Notion database. For each story: a headline, a 100–150 word paragraph, and links to the outlets that reported it. A status line at the bottom says which feeds failed, how many articles were read, and what the run cost.
 - **Schedule:** feeds are collected every day at 06:15; the brief is written on Monday, Wednesday and Friday at 06:30 and covers everything since the previous brief.
 - **Out of scope for v1:** email newsletters, podcasts, embeddings.
 
